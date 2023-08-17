@@ -18,6 +18,7 @@
 - select * FROM {실제 데이터베이스 테이블 명}
 - namespace : Mapper interface 위치
 - select resultType : Mapping 될 dto 위치
+- insert와 같이 동적인 데이터를 다룰 대는 ${example}과 같은 형태 사용
 
 
 <br/>
