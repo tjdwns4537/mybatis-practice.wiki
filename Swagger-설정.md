@@ -72,6 +72,10 @@ public class SwaggerConfig {
 
 <br/>
 
+#### Controller 작성 코드
+- @Operation(summary="메소드 요약 정보", description="result 정보", tags={""})
+- @ApiOperation(value="API명세")
+
 #### 사용하지 않은 기능
 - GroupedOpenApi: 그룹 설정된 api들만 문서에 노출시킬 수 있게 해줍니다. (프로젝트가 충분히 크다면 API분류를 통해 스펙을 다양하게 문서화 할 수 있다는 장점을 지님)
 
