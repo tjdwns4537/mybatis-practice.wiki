@@ -58,12 +58,13 @@ public class SwaggerConfig {
 
 ### 코드 설명
 
-- @OpenAPIDefinition: 명세 전체에 대한 공통 설명
+- @OpenAPIDefinition: 명세 전체에 대한 공통 설명 ( OpenAPI 3.0 스펙을 정의하는 데 사용되는 어노테이션 )
+- apiInfo(): Swagger API문서에 대한 설명을 표기 (선택) (Swagger와 Spring Boot 프로젝트를 통합하고 API 문서를 생성하기 위한 것)
+
 - @EnableSwagger2: 스웨거 활성화
 - Docket: Swagger 설정을 도와주는 클래스
 - groupName(): Docker Bean 충돌 방지를 위함
 - consume(), produces()는 각각 Request Content-Type, Response Content-Type에 대한 설정 (선택)
-- apiInfo(): Swagger API문서에 대한 설명을 표기 (선택)
 - select(): ApiSelectorBuilder를 생성해 apis()와 paths()를 사용할 수 있게 해줌
 - apis(): Swagger API문서로 만들기 원하는 Base Package 경로 (필수)
 - path(): URL경로를 지정해 해당 URL에 해당하는 요청만 Swagger API 문서로 만듬 (필수)
