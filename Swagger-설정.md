@@ -69,7 +69,9 @@ public class SwaggerConfig {
 - path(): URL경로를 지정해 해당 URL에 해당하는 요청만 Swagger API 문서로 만듬 (필수)
 - useDefaultResponseMessages(): false로 설정하면 swagger에서 제공해주는 응답코드에 대한 기본 메시지를 제거해줌 (200,401,403,404)
 
-* 사용하지 않은 기능
+<br/>
+
+#### 사용하지 않은 기능
 - GroupedOpenApi: 그룹 설정된 api들만 문서에 노출시킬 수 있게 해줍니다. (프로젝트가 충분히 크다면 API분류를 통해 스펙을 다양하게 문서화 할 수 있다는 장점을 지님)
 
 ```
