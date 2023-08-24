@@ -7,6 +7,7 @@ implementation group: 'io.springfox', name: 'springfox-swagger2', version: '3.0.
 implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.0.2'
 ```
 
+- springboot/swagger version 호환성을 맞춰야함
 
 <br/>
 
